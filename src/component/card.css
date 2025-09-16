@@ -1,0 +1,197 @@
+.card-section{
+width: 357px;
+height: 68px;
+gap: 4px;
+border-width: 2px;
+border-radius: 16px;
+padding-top: 16px;
+padding-right: 12px;
+padding-bottom: 16px;
+padding-left: 12px;
+border:2px solid rgba(242, 242, 242, 1);
+box-sizing: border-box;
+
+
+}
+.card-section-main{
+width: 335.3074951171875px;
+height: 36px;
+display: flex;
+}
+.card-section-part1{
+width: 213px;
+height: 36px;
+display: flex;
+flex-direction: column;
+gap: 4px;
+}
+.card-section-part1-name{
+font-family: Roboto;
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+line-height: 100%;
+color:rgba(107, 114, 128, 1);
+}
+.card-section-part1-data{
+width: 213px;
+height: 14px;
+display: flex;
+gap: 4px;
+align-items: center;
+}
+.card-section-part1-data-main{
+width: 145px;
+height: 14px;
+font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: 0%;
+color:rgba(153, 153, 153, 1);
+}
+.card-section-part2{
+width:130px;
+height: 32px;
+
+display: flex;
+justify-content: end;
+align-items: center;
+}
+.update-status{
+width: 122.30750274658203px;
+height: 32px;
+color:white;
+border-radius: 24px;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 7.5px;
+box-sizing: border-box;
+background-color: rgba(129, 52, 175, 1);
+font-size:12px ;
+
+}
+.update-status-icon{
+width:24px;
+height:24px;
+}
+.unpaid{
+width: 68px;
+height: 32px;
+border-radius: 24px;
+box-sizing: border-box;
+background-color: rgba(242, 242, 242, 1);
+color:rgba(153, 153, 153, 1);
+display: flex;
+justify-content: center;
+align-items: center;
+font-size: 12px;
+
+}
+.disputed{
+width: 78px;
+height: 32px;
+border-radius: 24px;
+gap: 7.5px;
+box-sizing: border-box;
+background-color: rgba(255, 177, 177, 1);
+color:rgba(255, 45, 85, 1);
+display: flex;
+justify-content: center;
+align-items: center;
+font-size: 12px;
+
+}
+.paid{
+width: 54px;
+height: 32px;
+border-radius: 24px;
+gap: 7.5px;
+box-sizing: border-box;
+background-color: rgba(156, 239, 184, 1);
+color:rgba(52, 199, 89, 1);
+display: flex;
+justify-content: center;
+align-items: center;
+font-size: 12px;
+}
+.partially-paid{
+width: 101px;
+height: 32px;
+border-radius: 24px;
+gap: 7.5px;
+background-color: rgba(255, 250, 229, 1);
+color:rgba(255, 204, 0, 1);
+display: flex;
+justify-content: center;
+align-items: center;
+font-size: 12px;
+
+}
+.bell-icon{
+width:15px;
+height:19.19px;
+color:rgba(153, 153, 153, 1);
+}
+.edit-icon{
+    width:14.17px;
+    height:14.17px;
+    color:rgba(153, 153, 153, 1);
+
+}
+.status-badge-overdue{
+width: 75px;
+height: 32px;
+border-radius: 24px;
+display: flex;
+justify-content: center;
+align-items: center;
+background-color:rgba(255, 177, 177, 1) ;
+color:rgba(255, 45, 85, 1);
+font-size:12px;
+}
+.overdue{
+    display: flex;
+    
+    justify-content: center;
+    align-items: center;
+    gap:7.5px;
+}
+.awaited{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:7.5px;
+}
+.status-badge-awaited{
+width: 74px;
+height: 32px;
+border-radius: 24px;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 7.5px;
+background-color: rgba(255, 250, 229, 1);
+color:rgba(255, 204, 0, 1);
+font-size: 12px;
+}
+.status-badge-draft{
+width: 57px;
+height: 32px;
+border-radius: 24px;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 7.5px;
+background-color: rgba(242, 242, 242, 1);
+color:rgba(153, 153, 153, 1);
+font-size: 12px;
+}
+.draft{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:7.5px;
+}

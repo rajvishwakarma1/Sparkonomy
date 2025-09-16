@@ -1,0 +1,550 @@
+
+
+.mobile-header {
+    width: 390px;
+    height: 950px;
+    background-color: rgba(232,205,231,1);
+ 
+    
+}
+
+.mobile-info{
+    width:390px;
+    height:54px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.time{
+    width:139.43px;
+    height:54px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    font-weight: 590;
+    font-size: 17px;
+  line-height: 22px;
+  letter-spacing: 0px;
+ font-family: Arial, Helvetica, sans-serif;
+    
+}
+.battery-level{
+    width:139.43px;
+    height:54px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap:5px;
+    
+    
+}
+.profile-header{
+    width:370px;
+    height:44px;
+    top:54px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.hero-section{
+    width:390px;
+    height:2120px;
+    background-color: white;
+    border-top-left-radius: 46px;
+    border-top-right-radius: 46px;
+    display: flex;
+    flex-direction:column;
+    
+    align-items: center;
+    box-sizing: border-box;
+    padding: 16px 8px;
+
+ 
+    
+}
+.profile-section{
+    width:40px;
+    height:40px;
+}
+.profile-section img{
+     width:40px;
+    height:40px;
+    border-radius: 50%;
+}
+.back-section{
+    display: flex;
+    flex-direction: row;
+    width:78px;
+    justify-content: end;
+    align-items: center;
+}
+.back-main{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width:62px;
+    height:22px;
+}
+.back-icon{
+font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 600;         /* 590 ≈ 600 semibold */
+  font-size: 17px;
+  line-height: 22px;
+  letter-spacing: 0px;
+  width: 17px;              /* optional, usually text width auto hoti hai */
+  height: 22px;             /* optional, usually line-height handle karta hai */
+ 
+}
+.back-text{
+  font-family:sans-serif;
+  font-size: 17px;
+  line-height: 22px;
+  letter-spacing: -0.43px;
+  width: 39px;                  /* optional, text usually auto width */
+  height: 22px;                 /* optional, line-height usually handle karta hai */
+ 
+}
+.title-section{
+    width:88px;
+    height:22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+.dashboard-title{
+    color:#000000;
+    font-weight: 600;
+    font-size: 17px;
+}
+.graph-section{
+    width:358px;
+    height:960px;
+    display: flex;
+    flex-direction: column;
+    gap:12px;
+  
+ 
+}
+.invoices{
+width:377px;
+height:902px;
+display: flex;
+flex-direction: column;
+gap:10px;
+padding: 10px;
+box-sizing: border-box;
+}
+.hero-data{
+    width:377px;
+    height:1886px;
+    display: flex;
+    flex-direction: column;
+    gap:24px;
+    justify-content: center;
+    align-items: center;
+   
+}
+.footer {
+ 
+  width: 329px;
+  height: 41px;
+  margin-top: 95px;
+    display: flex;
+  flex-direction: column;
+  align-items: center;           
+  justify-content: space-between;
+  gap:12px;
+ 
+}
+
+.footer hr {
+width:100%;
+border: 1px solid var(--Light-Grey, #F2F2F2)
+}
+
+
+
+.logo{
+ width:133px;
+ height:29px;
+
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ gap:1px;
+}
+.logo img{
+width: 76.15435028076172px;
+height: 14.000099182128906px;
+}
+.tagline{
+width: 133px;
+height: 14px;
+font-family:Georgia, 'Times New Roman', Times, serif;
+font-weight: 400;
+font-style: Regular;
+font-size: 10px;
+line-height: 140%;
+letter-spacing: 0%;
+text-align: center;
+color:#999999;
+line-height: 140%;
+}
+.graph-section-1{
+    width:358px;
+    height:160px;
+    background-color: #F2F2F2;
+    border-radius: 36px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:14px;
+}
+.graph-section-1-content
+{
+   width:334px;
+   height:50px;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   gap:8px;
+   
+}
+.graph-section-1-heading{
+ 
+    width: 334px;
+   height: 28px;
+   font-family: sans-serif;
+   font-weight: 600;
+   font-style: SemiBold;
+   font-size: 24px;
+   line-height: 100%;
+   letter-spacing: 0%;
+   text-align: center;
+    background: linear-gradient(to bottom, #DD2A7B 1.49%, #9747FF 42.07%, #334CCA 99.84%);
+    -webkit-background-clip: text;   /* Chrome, Safari */
+    -webkit-text-fill-color: transparent;
+    background-clip: text;           /* Firefox ke liye */
+    color: transparent; 
+    
+    
+
+}
+.graph-section-1-p{
+width: 334px;
+height: 14px;
+font-family:sans-serif;
+font-weight: 400;
+font-style: Regular;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: 0.4px;
+text-align: center;
+color:#999999;
+
+
+
+}
+.graph-section-1-icon{
+    width:64px;
+    height:64px;
+   
+}
+.addition-icon {
+    width: 50.67px;
+    height: 50.67px;
+    position: relative; 
+    top: 6.67px;
+    left: 6.67px;
+    color: #b5849a;
+   
+  
+}
+.graph-section-2{
+    width: 377;
+   height: 44px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+  
+   
+}
+.graph-section-2 p{
+font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: 0px;
+color: #8134AF;
+
+}
+.graph-section-3{
+width: 358px;
+height: 122px;
+
+border:2px solid #F2F2F2;
+border-radius: 16px;
+display: flex;
+justify-content: center;
+align-items: center;
+
+}
+.graph-section-4{
+width: 358px;
+height: 81px;
+border:2px solid #F2F2F2;
+border-radius: 16px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+padding-left: 12px;
+
+box-sizing: border-box;
+}
+.graph-section-5{
+width: 356px;
+height: 81px;
+
+display: flex;
+gap:12px;
+}
+
+
+.graph-section-6{
+width:358px;
+height:412px;
+border:2px solid #F2F2F2;
+border-radius: 16px;
+gap: 24px;
+border-width: 2px;
+border-radius: 16px;
+padding-top: 16px;
+padding-right: 12px;
+padding-bottom: 16px;
+padding-left: 12px;
+box-sizing: border-box;
+
+
+}
+.graph-section-3-time{
+width: 333px;
+height: 18px;
+gap: 4px;
+display: flex;
+flex-direction: row;
+align-items: center;
+justify-content: space-between;
+
+}
+.graph-section-3-date {
+    width:144px;
+    height:18px;
+    color:#999999;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 12px;
+    text-align: center;
+}
+.graph-section-3-time{
+    
+    color:#999999;
+    font-size: 14px;
+    font-weight: 500;
+    height:18px;
+   
+}
+.graph-section-3-month{
+    width: 334px;
+    height: 64px;
+    display: flex;
+    flex-wrap: wrap;
+   
+    gap:8px;
+ 
+}
+.graph-section-3-month-data {
+width: 80px;
+height: 28px;
+border-width: 1px;
+border-radius: 16px;
+border:2px solid #F2F2F2;
+font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 140%;
+letter-spacing: 0%;
+display: flex;
+justify-content: center;
+align-items: center;
+color:#999999;
+gap:10px;
+
+}
+.graph-section-3-part1{
+    width:334px;
+    height:90px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  
+   
+}
+.crown{
+    color:#9051C8;
+    width:20px;
+    height:18px;
+}
+.pink{
+    background-color:#eee4e8;
+    color:#9747FF;
+    border:2px solid #f2eaea;
+}
+.graph-section-4-part1{
+  width:208px;
+  height:49px;
+  display: flex;
+  flex-direction: column;
+  gap:8px;
+  
+}
+.graph-section-4-content{
+width: 208px;
+height: 18px;
+font-family: Roboto;
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+color:rgba(153, 153, 153, 1);
+}
+.graph-section-4-number{
+ width: 208px;
+height: 18px;
+font-family: Roboto;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+color: rgba(129, 52, 175, 1);
+}
+.graph-section-5-part1{
+width: 172px;
+height: 81px;
+gap: 4px;
+opacity: 1;
+border-width: 2px;
+border-radius: 16px;
+padding-top: 16px;
+padding-right: 12px;
+padding-bottom: 16px;
+padding-left: 12px;
+border:2px solid #F2F2F2;
+border-radius: 16px;
+box-sizing: border-box;
+display: flex;
+}
+.graph-section-5-part2{
+width: 148px;
+height: 49px;
+gap: 12px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+}
+.graph-section-5-part2-number{
+    width: 84px;
+height: 19px;
+font-family: Roboto;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+color: rgba(129, 52, 175, 1);
+
+}
+.graph-section-5-part2-content{
+width: 110px;
+height: 18px;
+gap: 4px;
+font-family: Roboto;
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+color:rgba(153, 153, 153, 1);
+}
+.graph-section-6-heading{
+  width: 334px;
+height: 18px;
+gap: 4px;
+font-family: Roboto;
+font-weight: 600;
+font-style: Medium;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+color:rgba(107, 114, 128, 1);
+}
+.graph-section-6-part1{
+width: 334px;
+height: 358px;
+gap: 4px;
+
+}
+.graph-section-6-part1-content{
+width: 299px;
+height: 40px;
+opacity: 1;
+font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 140%;
+letter-spacing: 0%;
+color:rgba(107, 114, 128, 1);
+
+}
+
+.graph-section-6-part1 img{
+   width: 334px;
+    height: 314px;
+}
+.invoices-part1{
+width: 357px;
+height: 24px;
+display: flex;
+gap:112px;
+align-items: center;
+
+}
+.invoices-part1-content{
+width: 221px;
+height: 19px;
+
+font-family: Roboto;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 16px;
+color:rgba(153, 153, 153, 1);
+
+
+}
+.invoices-part1-icon{
+   width: 24px;
+height: 24px;
+
+}
+

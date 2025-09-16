@@ -1,0 +1,30 @@
+
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ .main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+ }
+ .mobile{
+  width:390px;
+  height:2234px;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  
+ }
+
+@media (min-width: 420px) {
+ .main{
+  background-color: #444444;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+ }
+}
